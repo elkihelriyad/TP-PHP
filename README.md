@@ -1,10 +1,11 @@
-# Travaux pratiques PHP et MySQL
+# TP 05 — Session
 
-Chaque branche contient une application indépendante et son guide de lancement.
+Se connecter avec un compte fictif, accéder au profil privé et fermer la session.
 
-- [TP 01 — CRUD](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp01-crud)
-- [TP 02 — CAPTCHA](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp02-captcha)
-- [TP 03 — Chat](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp03-chat)
-- [TP 04 — Formulaire](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp04-formulaire)
-- [TP 05 — Session](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp05-session)
-- [TP 06 — Upload](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp06-upload)
+Placer le dossier dans `htdocs` (XAMPP) ou `www` (WAMP), démarrer Apache, puis ouvrir `http://localhost/<dossier>/index.php`. Activer les cookies.
+
+Compte fictif — identifiant `etudiant`, mot de passe `Classe2026!`.
+
+Cours, pages PDF 103–113 et 129–139 pour POST, les cookies et le cycle de vie de la session, 250–271 pour la validation et l’échappement.
+
+Compléments natifs — empreinte de démonstration créée avec `password_hash()` et vérifiée avec `password_verify()`. `session_name()`, `session_regenerate_id()` et `session_get_cookie_params()` isolent la session, renouvellent son identifiant et permettent de supprimer son cookie. `random_bytes()` et `bin2hex()` protègent la déconnexion. `header()` et `exit` appliquent les redirections.
