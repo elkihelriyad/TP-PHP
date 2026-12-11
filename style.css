@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef2f6; color: #18283a; font: 1rem/1.5 Arial, sans-serif; }
+main { max-width: 52rem; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin: 0 0 1.1rem; font-size: 1.85rem; }
+h2 { margin: 0 0 .8rem; font-size: 1.2rem; }
+section { margin: 0 0 1rem; padding: 1.2rem; border: 1px solid #d2dce7; border-radius: .65rem; background: white; }
+form { margin: 0; }
+label { display: block; margin-top: .65rem; font-weight: bold; }
+input:not([type=hidden]), textarea { display: block; width: 100%; max-width: 32rem; margin: .25rem 0 .65rem; padding: .55rem; border: 1px solid #7d90a5; border-radius: .3rem; font: inherit; }
+textarea { resize: vertical; }
+button { margin: .4rem .45rem .4rem 0; padding: .55rem .8rem; border: 1px solid #214d7c; border-radius: .3rem; background: #214d7c; color: white; cursor: pointer; font: inherit; }
+a { color: #174b83; }
+.succes, .erreur { padding: .55rem .7rem; border-radius: .3rem; }
+.succes { color: #175338; background: #e0f3e9; }
+.erreur { color: #852627; background: #fde9e9; }
+article { padding: .65rem 0; border-bottom: 1px solid #d2dce7; overflow-wrap: anywhere; }
+article p { margin: .25rem 0; white-space: pre-wrap; }
+time { color: #40566f; font-size: .9rem; }
+@media (max-width: 36rem) { main { margin-top: 1rem; } section { padding: .8rem; } }
