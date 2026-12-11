@@ -1,10 +1,9 @@
-# Travaux pratiques PHP et MySQL
+# TP 02 — CAPTCHA
 
-Chaque branche contient une application indépendante et son guide de lancement.
+Valider un formulaire à l’aide d’une addition conservée en session. Un nouveau défi est présenté après chaque tentative et peut aussi être demandé manuellement.
 
-- [TP 01 — CRUD](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp01-crud)
-- [TP 02 — CAPTCHA](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp02-captcha)
-- [TP 03 — Chat](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp03-chat)
-- [TP 04 — Formulaire](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp04-formulaire)
-- [TP 05 — Session](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp05-session)
-- [TP 06 — Upload](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp06-upload)
+Placer le dossier dans `htdocs` (XAMPP) ou `www` (WAMP), démarrer Apache, puis ouvrir `http://localhost/<dossier>/index.php`. Activer les cookies pour la session.
+
+Cours, pages PDF 47–55 et 71–72 pour les opérateurs et la boucle, 103–109 et 135–139 pour POST et les sessions, 250–271 pour la validation et l’échappement.
+
+Complément natif — `random_int()` génère les nombres du défi arithmétique demandé.
