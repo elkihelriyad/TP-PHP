@@ -1,10 +1,9 @@
-# Travaux pratiques PHP et MySQL
+# TP 04 — Formulaire
 
-Chaque branche contient une application indépendante et son guide de lancement.
+Valider les champs d’une inscription côté serveur, afficher les erreurs au niveau des champs et présenter un récapitulatif du nom et de l’adresse e-mail.
 
-- [TP 01 — CRUD](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp01-crud)
-- [TP 02 — CAPTCHA](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp02-captcha)
-- [TP 03 — Chat](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp03-chat)
-- [TP 04 — Formulaire](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp04-formulaire)
-- [TP 05 — Session](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp05-session)
-- [TP 06 — Upload](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp06-upload)
+Placer le dossier dans `htdocs` (XAMPP) ou `www` (WAMP), démarrer Apache, puis ouvrir `http://localhost/<dossier>/index.php`.
+
+Cours, pages PDF 163–198 pour `preg_match()` et la robustesse du mot de passe, 204–226 pour `filter_input()` et `filter_var()`, 250–271 pour les erreurs, la conservation des valeurs et `htmlspecialchars()`.
+
+Le masque du nom emploie les classes Unicode de PCRE pour accepter les noms accentués. Le modificateur `D` exige une fin de chaîne stricte.
