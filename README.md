@@ -1,10 +1,11 @@
-# Travaux pratiques PHP et MySQL
+# TP 01 — CRUD
 
-Chaque branche contient une application indépendante et son guide de lancement.
+Ajouter, lister, modifier et supprimer des étudiants. Le tableau est trié par nom et la suppression demande une confirmation.
 
-- [TP 01 — CRUD](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp01-crud)
-- [TP 02 — CAPTCHA](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp02-captcha)
-- [TP 03 — Chat](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp03-chat)
-- [TP 04 — Formulaire](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp04-formulaire)
-- [TP 05 — Session](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp05-session)
-- [TP 06 — Upload](https://github.com/elkihelriyad/TP-PHP-MySQL/tree/tp06-upload)
+1. Placer le dossier dans `htdocs` (XAMPP) ou `www` (WAMP), puis démarrer Apache et MySQL.
+2. Importer `database.sql` dans phpMyAdmin et adapter les paramètres locaux de `connexion.php` au besoin. Activer PDO MySQL.
+3. Ouvrir `http://localhost/<dossier>/index.php`.
+
+Cours, pages PDF 103–109 et 250–271 pour les formulaires et l’échappement, 302–311 pour PDO et le schéma, 320–348 pour les requêtes préparées et le tri.
+
+Compléments natifs pour les envois sensibles et la redirection après écriture — `random_bytes()`, `bin2hex()`, `header()` et `exit`.
